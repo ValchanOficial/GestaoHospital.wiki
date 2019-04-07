@@ -4,7 +4,7 @@
 
 [2. Compilando o sistema]()
 
-[3. Executando os requests]()
+[3. Executando os requests](https://github.com/ValchanOficial/GestaoHospital/wiki/3.-Executando-os-requests)
 
 [4. Executando testes unitários]()
 
